@@ -1,0 +1,16 @@
+{
+  "name": "studio-paint-pro",
+  "version": "5.0.0",
+  "description": "Studio Paint Pro — Modular TypeScript architecture",
+  "type": "module",
+  "scripts": {
+    "dev":        "vite",
+    "build":      "tsc && vite build",
+    "typecheck":  "tsc --noEmit",
+    "build:tsc":  "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite":       "^5.0.0"
+  }
+}
